@@ -13,7 +13,7 @@ I am usually around certain fandom spots (TFC and CRK)
 
 ♡ Pls don't copy my pony designs
 
-✧ Ask to take inspo from my pony design. If my name says "No inspo" or simply "Inspo❌", pls respect that and don't take inspo.
+✧ Ask to take inspo from my pony designs. If my name says "No inspo" or simply "Inspo❌", pls respect that and don't take inspo.
 
 ♡ Pls don't pressure me into RP 
 
