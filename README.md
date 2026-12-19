@@ -1,3 +1,4 @@
+![My banner](download%20-%202026-12-19T154137.297.jpg)
 ### ✦ ⋆ ♡ Pony Town ♡ ⋆ ✦
 I am usually around certain fandom spots (TFC and CRK) 
 
